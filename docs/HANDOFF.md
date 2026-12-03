@@ -1,29 +1,13 @@
-# Agent handoff
+# Phase 0 handoff · December 3, 2026 PHT
 
-Notion MVP is the task status/approval authority. GitHub holds technical evidence. Keep both aligned manually; no automatic sync is configured.
+**Codex completed the read-only inspection of Barong Heneral (copy).** Framer authentication, the published site and browser QA worked in Cloud. Both launch routes remain blocked pending the acceptance tests in the checklist. ChatGPT Work owns Notion synchronization, Google Sheets and Drive review, and project coordination. [Audit and issues](WEBSITE_AUDIT.md#verified-requirements) · [Launch gates](LAUNCH_CHECKLIST.md)
 
-| BH task | Owner | Deliverable | Status | Evidence/PR | Next action |
-|---|---|---|---|---|---|
-| BH-00–03 | Codex + Work | Exact project audit, assets access and rollback | Not started | — | Connect Framer; verify resources |
-| BH-04–12 | Work | Approved images and verified catalog manifest | Not verified | — | Locate Drive folder and sheet |
-| BH-13–25 | Codex | CMS, responsive storefront, approved commerce route | Not verified | — | Audit before changes |
-| BH-26–36 | Work + Codex + owner | Policies, QA, launch approval | Not verified | — | Confirm business facts and tests |
-
-## Handoff entry template
-- Date/time and agent:
-- BH task IDs:
-- Work completed and evidence:
-- GitHub issue/PR/commit:
-- Framer version/preview:
-- Notion update (done/pending and reason):
-- Blockers, approval needed, next owner/action:
-
-## December 3, 2026 PHT · Phase 0 handoff
-
-| Existing BH range | ChatGPT Work assignment | Handoff evidence and dependency |
+| Existing BH work | Assigned role | Evidence or decision needed |
 |---|---|---|
-| BH-04–08 | Confirm approved image folder and review image-to-item-code matches, hero images and galleries. | Obtain owner-approved asset access. Return item code, asset reference and exceptions for Codex to compare against Framer. |
-| BH-09–12 | Reconcile source catalog item codes, prices, approved descriptions and any missing facts. | Spreadsheet access is blocked by Cloud egress. Use verified source access and flag open owner decisions. |
-| BH-26–32 | Prepare policy inputs with the owner and independently check the verified preview on mobile and desktop once available. | Use the verified preview URL from Codex. Record route, viewport, reproduction steps and sanitized evidence. |
+| BH-00–03 and project coordination | ChatGPT Work | Update the existing MVP with issues #1–10, P0/P1/P2, owners, dependencies and acceptance criteria from the audit. Mark access and inspection complete. Keep implementation and launch approval open. Link the GitHub branch or PR and confirm exact task mappings. |
+| BH-04–14 · catalog and assets | ChatGPT Work, with owner sign-off | Return a per-SKU manifest with approved item identity, PHP price or “From” rule, size/variant stock, order method, supplied description, approved primary/secondary image references and any reason to withhold. Reconcile all 48 CMS rows, seven live categories and 13 coming-soon categories. Prioritize BH-BT-01 and BH-BT-03 for the ordering and stock regressions. |
+| BH-17, BH-23–27 · business facts | ChatGPT Work coordinates, owner approves | Provide business name, public address and contact, inquiry recipient, approved payment methods, dispatch times, fees, destinations, pickup, returns, privacy contact and warranty. Resolve the conflicting worldwide free-shipping, ₱15 flat-rate, USD and Fe Vesture claims. |
+| BH-13–25, BH-28–32 · implementation and QA | Codex after approval for an implementation phase | Start with checkout, eligibility/stock, consultation/contact, category links and currency. Retest each issue against the published acceptance criteria in a safe test environment. ChatGPT Work independently checks selected content and inquiry delivery. |
+| BH-33–36 · release | Owner with Codex | Approve scope, rollback reference and target domain. Review evidence and issue a go/no-go decision on December 5 PHT. |
 
-Codex owns Framer access, the read-only inventory, preview verification and technical QA. The owner supplies approved access and decides launch scope. Assignments are recorded here pending access to the existing Notion MVP. No Notion status or priority changes have been applied.
+**Continuation.** Use branch `audit/codex`. The November 19 baseline is Framer deployment `f74d239b7`. The audit produced documentation, evidence screenshots and issues. No Framer edits, test payment, order or publication occurred. The authenticated API and public browser checks require no local transfer. [Verified site](https://heavenly-benefits-974767.framer.app/)

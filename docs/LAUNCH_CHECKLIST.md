@@ -1,34 +1,27 @@
-# Saturday launch gate — December 5, 2026 (PHT)
+# Saturday launch decision · December 5, 2026 PHT
 
-All unchecked = not independently verified. See Notion for BH task-level status; this is an acceptance checklist, not a duplicate tracker.
+**Full e-commerce is a no-go for the audited deployment.** A populated cart leads to a 404 at checkout, a one-unit SKU can be added twice, and all 48 products have an unverified order method. The six P0 issues remain open. There is no evidence-backed commitment date for complete commerce until checkout and order fulfillment pass an end-to-end test. [Audit and acceptance tests](WEBSITE_AUDIT.md#verified-requirements)
 
-## Both launch routes
-- [ ] Exact Framer copy verified and safe rollback recorded (BH-00–03).
-- [ ] Approved, SKU-matched hero images; accurate price/identity; uncertain products withheld (BH-04–14).
-- [ ] Responsive homepage, navigation, categories, details, accessible primary actions (BH-15–18).
-- [ ] Business disclosures, verified contact/inquiry form with phone, relevant privacy and policies (BH-26–27).
-- [ ] Critical security, accessibility, performance and broken-link defects resolved (BH-28–32).
-- [ ] Domain/HTTPS and required plan verified; owner approves final scope and publish (BH-33–34).
-- [ ] Production smoke test and rollback readiness (BH-35).
+## Verified in Phase 0
 
-## Route A: transactional store (preferred, conditional)
-- [ ] Owner approves commerce architecture, costs, shipping and merchant setup (BH-19, BH-23).
-- [ ] Verified sizes, inventory and totals; cart add/update/remove (BH-20–21).
-- [ ] Secure checkout, supported activated payment/COD, test success/failure/cancel/refund (BH-22–24).
-- [ ] Valid order record, notification, stock and fulfillment verified (BH-25, BH-32).
+- [x] Authenticated to Barong Heneral (copy) and loaded the URL returned by Framer in Chromium.
+- [x] Inventoried every published CMS product and category. Checked phone, tablet and desktop layouts.
+- [x] Verified local cart add, increment, decrement and remove. Checked flat-rate and pickup arithmetic.
+- [x] Recorded the current deployment baseline and a prior ready deployment in the audit.
 
-## Route B: catalog and inquiry only (owner must approve)
-- [ ] All nonfunctional cart and checkout entry points hidden, clear inquiry CTAs.
-- [ ] Confirm inquiries reach business inbox and accurate contact info; no unverified prices.
-- [ ] Do not describe site as fully transactional. Defer checkout until Route A passes.
+## December 3–4 · Parallel owner assignments
 
-No-go: unresolved P0 defects for approved route; no owner approval; wrong images or prices; broken primary flow; critical privacy/security issues. No live charge or publish without authorization.
+- [ ] **Owner and ChatGPT Work** — Supply SKU, asset and merchant approvals. Decide whether Saturday’s scope is transactional, inquiry-only, or deferred. Confirm who receives inquiries, shipping/pickup rules, business disclosures and go-live authority.
+- [ ] **Codex after authorization to implement** — Restore contact, consultation and shop actions (#3), fix category navigation (#5) and implement approved policies and promises (#4). Align currency, brand and metadata (#6).
+- [ ] **For transactional scope** — Connect checkout (#1), then enforce SKU eligibility, size selection and inventory (#2). Reconcile every in-scope price and asset with ChatGPT Work. Test the approved gateway in its test environment.
+- [ ] **For inquiry-only scope** — Show only owner-approved products and accurate images. Route primary actions to the verified inquiry channel, suppress cart, checkout and purchase claims, and confirm test delivery with the recipient. Reassess the relevant P0 issues against this narrower scope.
+- [ ] **Before accepting Framer edits** — Establish a restorable Framer copy or version with the owner. Confirm custom-domain/HTTPS configuration if that domain is in scope. Git history covers the audit documents only.
 
-## December 3 PHT decision and sequence
+## December 5 · Owner decision
 
-**No-go for December 5 on current evidence.** All gates above remain open. See [the access findings](WEBSITE_AUDIT.md).
+| Route | Evidence required to approve | Decision if missing |
+|---|---|---|
+| Full e-commerce | All six P0s closed and retested. Approved SKU and size can reach hosted checkout with the correct PHP amount and shipping. A test success creates one order and updates inventory and notifications. Decline, cancel, refund and fulfillment paths have evidence. | Defer transactional launch. |
+| Catalog and inquiry | Owner approves scope, policies, source data and photos. Mobile and desktop navigation and the inquiry path work. A test inquiry with phone reaches the named business recipient. Purchase paths are suppressed. | Defer the inquiry launch. |
 
-1. **P0, December 3–4.** Restore access to the Framer project, verified preview, Notion MVP and approved catalog sources. Confirm the project identity and rollback reference. Reconcile BH task ownership in the existing MVP.
-2. **P0, before the December 5 decision.** Audit the preview and validate catalog records, responsive navigation, primary actions, inquiries, policies and common launch gates. For transactional scope, additionally verify inventory, shipping, cart, checkout, payment outcomes and fulfillment in an approved test environment.
-3. **December 5 PHT.** Proceed only with the route whose P0 gates pass and whose scope the owner explicitly approves. If transaction gates are open, assess inquiry-only scope against its own gates. If any required gate for that scope is open, defer launch.
-4. **P1/P2.** Schedule verified, nonblocking issues after triage. Assign BH IDs and priorities from the existing MVP once reconciled.
+P1 work covers catalog filters (#7), gallery presentation (#8) and accessibility (#9). Any unverified hero image must be withheld from launch scope. Review-data field migration (#10) is P2. Publication requires the owner’s explicit approval and a production smoke test after release.
