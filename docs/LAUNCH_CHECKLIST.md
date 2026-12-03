@@ -23,3 +23,12 @@ All unchecked = not independently verified. See Notion for BH task-level status;
 - [ ] Do not describe site as fully transactional. Defer checkout until Route A passes.
 
 No-go: unresolved P0 defects for approved route; no owner approval; wrong images or prices; broken primary flow; critical privacy/security issues. No live charge or publish without authorization.
+
+## December 3 PHT decision and sequence
+
+**No-go for December 5 on current evidence.** All gates above remain open. See [the access findings](WEBSITE_AUDIT.md).
+
+1. **P0, December 3–4.** Restore access to the Framer project, verified preview, Notion MVP and approved catalog sources. Confirm the project identity and rollback reference. Reconcile BH task ownership in the existing MVP.
+2. **P0, before the December 5 decision.** Audit the preview and validate catalog records, responsive navigation, primary actions, inquiries, policies and common launch gates. For transactional scope, additionally verify inventory, shipping, cart, checkout, payment outcomes and fulfillment in an approved test environment.
+3. **December 5 PHT.** Proceed only with the route whose P0 gates pass and whose scope the owner explicitly approves. If transaction gates are open, assess inquiry-only scope against its own gates. If any required gate for that scope is open, defer launch.
+4. **P1/P2.** Schedule verified, nonblocking issues after triage. Assign BH IDs and priorities from the existing MVP once reconciled.
