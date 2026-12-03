@@ -15,3 +15,9 @@ No website changes have been verified. Add dated entries with BH task, agent, ch
 - Opened the published URL in Chromium. Checked all 48 product and 20 category URLs, the fixed routes, cart and wishlist interactions, contact and consultation entry points, and the checkout destination. Captured three viewport examples and ran axe-core on four representative pages.
 - Updated the audit, Saturday launch checklist and ChatGPT Work handoff. Created ten GitHub issues with BH references, reproduction evidence, dependencies and acceptance tests. [Issue index](WEBSITE_AUDIT.md#verified-requirements)
 - Recorded a no-go decision for complete e-commerce on the audited deployment. The website was inspected read-only. Framer baseline remains `f74d239b7`. Notion synchronization and source approvals are assigned to ChatGPT Work.
+
+## December 4, 2026 PHT · BH-17 · Draft inquiry flow
+
+- Created three unpublished Framer page copies for the inquiry workflow. Updated the draft homepage actions and product-detail action, and added the owner-approved inquiry email and form.
+- Saved the component source under `framer/CatalogInquiry.tsx`. Verified Framer’s stored source, type check, native rendering and five-breakpoint layer state. Chromium checked the email draft at 375, 768 and 1280 px.
+- Production still reports the November 19 deployment. No test email was sent. [Drafts, evidence and rollback](HANDOFF.md#december-4-pht--bh-17-inquiry-draft)
