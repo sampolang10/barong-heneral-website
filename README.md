@@ -17,7 +17,7 @@ Codex must read `AGENTS.md` and complete `docs/WEBSITE_AUDIT.md` with verified f
 
 ## Documents
 - `AGENTS.md`: shared operating rules for both agents.
-- `docs/WEBSITE_AUDIT.md`: initial audit template (not yet performed).
+- `docs/WEBSITE_AUDIT.md`: Phase 0 evidence, access blockers and pending storefront checks.
 - `docs/LAUNCH_CHECKLIST.md`: go/no-go criteria and work sequence.
 - `docs/HANDOFF.md`: task ownership and handoff log.
 - `docs/CHANGELOG.md`: actual changes and test/rollback evidence.
