@@ -11,3 +11,19 @@
 | BH-33–36 · release | Owner with Codex | Approve scope, rollback reference and target domain. Review evidence and issue a go/no-go decision on December 5 PHT. |
 
 **Continuation.** Use branch `audit/codex`. The November 19 baseline is Framer deployment `f74d239b7`. The audit produced documentation, evidence screenshots and issues. No Framer edits, test payment, order or publication occurred. The authenticated API and public browser checks require no local transfer. [Verified site](https://heavenly-benefits-974767.framer.app/)
+
+## December 4 PHT · BH-17 inquiry draft
+
+Codex prepared three native draft pages in the selected Framer project. The owner supplied `inquiries.barongheneralph@gmail.com` as the inquiry recipient. The project plan excludes branching, so the original pages serve as the rollback reference. The draft pages are excluded from publication.
+
+| Original page | Review in Framer | Draft behavior |
+|---|---|---|
+| Home · `augiA20Il` | [Home draft](https://framer.com/projects/Barong-Heneral-copy--GNKtHt51RtvvNfbwmNqA-5rCLq?node=r_i8Vi_8R) | The consultation actions lead to the inquiry draft. Shop Ready to Wear leads to the existing shop. |
+| Contact · `U3ptQiP9e` | [Inquiry draft](https://framer.com/projects/Barong-Heneral-copy--GNKtHt51RtvvNfbwmNqA-5rCLq?node=wNz4szsIH) | The form accepts a name, optional phone, product/style and message. It opens the customer's email app for review and sending. The address is also displayed for manual email. The original template store details and old form are hidden on this copy. |
+| Product detail · `cYd7vV7cE` | [Product draft](https://framer.com/projects/Barong-Heneral-copy--GNKtHt51RtvvNfbwmNqA-5rCLq?node=uLjgBFbll) | The primary cart row is hidden. The inquiry action passes the product slug to the form. The copy retains its CMS collection binding. |
+
+Framer type checking passed. Readback verified all five breakpoint variants, both component instances and the draft page flags. Chromium exercised the saved component in a local test at 375, 768 and 1280 px, including field validation and the recipient, product, phone and message in the email draft. [Framer-rendered form](evidence/BH-17/inquiry-form.png)
+
+**Release gates.** Test sending from an actual email client and confirm receipt in the approved inbox. Before publishing a catalog-only release, apply the approved changes at the canonical routes, update draft-only link targets, and remove all remaining purchase entry points, including cards, header and cart. Category links, policies and source approvals remain open per the launch checklist.
+
+**Rollback.** The original home, contact and product pages and production deployment `f74d239b7` retain the baseline. To discard this iteration, retain the originals and discard only the three BH-17 draft copies. The new CatalogInquiry.tsx component is used by the draft copies.
